@@ -1,20 +1,20 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
     <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
     <Authors>Trevor Fayas @KenticoDevTrev</Authors>
     <Company>Kentico Community</Company>
-    <Description>Adjusted Get Default Language to fall back to Content Default Language.  Changed ICachingReferenceService to ICacheReferenceService to fit other ICache motif.</Description>
+    <Description>Advanced Caching tools for Xperience by Kentico</Description>
     <PackageProjectUrl>https://raw.githubusercontent.com/KenticoDevTrev</PackageProjectUrl>
     <PackageIcon>kentico-icon-128x128.png</PackageIcon>
-    <Version>3.3.0</Version>
+    <Version>4.0.0</Version>
     <Copyright>Trevor Fayas</Copyright>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <RepositoryUrl>https://raw.githubusercontent.com/KenticoDevTrev</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PackageTags>Xperience, Kentico, XbyK, Caching</PackageTags>
-    <PackageReleaseNotes>Fixed Null reference from Xperience Code</PackageReleaseNotes>
+    <PackageReleaseNotes>Xperience implementation, updated for Kentico Xperience 32.0.2 and .net 10</PackageReleaseNotes>
     <PackageId>XperienceCommunity.DevTools.MVCCaching</PackageId>
     <AssemblyName>$(MSBuildProjectName.Replace(" ", "_"))</AssemblyName>
     <Product>XperienceCommunity.DevTools.MVCCaching</Product>
@@ -24,7 +24,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Kentico.Xperience.WebApp" Version="31.0.0" />
+    <PackageReference Include="Kentico.Xperience.WebApp" Version="32.0.2" />
   </ItemGroup>
 
 	<ItemGroup>

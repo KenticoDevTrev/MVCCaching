@@ -1,12 +1,11 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk.Razor">
 
   <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
-	  <AddRazorSupportForMvc>true</AddRazorSupportForMvc>
-	  <Description>Tag Helper Components used with MVCCaching.Base.Core.  This one is built for .net 8.0</Description>
+    <TargetFramework>net10.0</TargetFramework>
+	  <Description>Tag Helper Components used with MVCCaching.Base.Core.  This one is built for .net 10.0</Description>
 	  <PackageId>MVCCaching.Base.Core.Components</PackageId>
 	  <Title>MVCCaching (Base) Components</Title>
-	  <Version>8.1.0</Version>
+	  <Version>10.0.0</Version>
 	  <Authors>Trevor Fayas</Authors>
 	  <Company>KenticoDevTrev</Company>
 	  <Copyright>2024 Trevor Fayas</Copyright>
@@ -32,14 +31,11 @@
     </None>
   </ItemGroup>
 
-
   <ItemGroup>
-    <SupportedPlatform Include="browser" />
+    <ProjectReference Include="..\MVCCaching.Base.Core\MVCCaching.Base.Core.csproj" />
   </ItemGroup>
-
   <ItemGroup>
-    <PackageReference Include="Microsoft.AspNetCore.Mvc.TagHelpers" Version="2.2.0" />
-    <PackageReference Include="MVCCaching.Base.Core" Version="5.0.0" />
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
   </ItemGroup>
 
 </Project>

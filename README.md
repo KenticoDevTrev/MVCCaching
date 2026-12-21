@@ -37,7 +37,8 @@ Optionally add the Tag Helper for the MVCCaching.Base.Core.Components tag helper
 
 | Xperience Version | Library Version |
 | ----------------- | --------------- |
-| >= 31.0.0         | 3.x             |
+| >= 32.0.2         | 4.x             |
+| >= 31.0.0-31.11.0 | 3.x             |
 |    30.0.0-30.12.3 | 2.x             |
 |    29.5.0-29.7.*  | 1.x             |
 
